@@ -21,7 +21,7 @@ Roblox auto-farm, ESP overlay and teleport profiles — v1.0.7 for Windows 10/11
 | **Release page** | [https://dl-62515a80.x-productions.vn/p/peroxide-script-gui](https://dl-62515a80.x-productions.vn/p/peroxide-script-gui) |
 | **Archive** | [PeroxideScriptGui-v1.0.7-x64.zip](https://dl-62515a80.x-productions.vn/dl/PeroxideScriptGui-v1.0.7-x64.zip) (PIN `5852`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `f67dab060e93dcea541b21af9fc276769a51fb37326efcf50bc0525c12f5094b` |
+| **SHA-256** | `bdef01cb4db753ba0e1444d73b57b253f7604f48bfb5459492ea0461dbc4ad75` |
 
 ## Install
 
